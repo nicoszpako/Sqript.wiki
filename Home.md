@@ -1,0 +1,1 @@
+[Clic here for the Sqript official documentation](https://sqript.fr/doc/index.html)
